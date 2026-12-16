@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Atlas Homepage / 产品首页
+    url: https://atlas.kagura-agent.com
+    about: Try Atlas and explore live demos / 体验 Atlas 与交互演示
+  - name: Atlas Marketplace / 模板市场
+    url: https://atlas.kagura-agent.com/marketplace
+    about: Browse reusable live scratchpad templates / 浏览可复用的 Live 草稿纸模板
