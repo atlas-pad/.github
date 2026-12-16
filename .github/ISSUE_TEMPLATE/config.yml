@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Show Your Scratchpad & Discussions / 晒草稿纸与社区讨论
+    url: https://github.com/atlas-pad/community/discussions
+    about: Share your live scratchpads, ask MCP install questions, or discuss workflows / 晒出你的草稿纸、安装排错或交流工作流
   - name: Atlas Homepage / 产品首页
     url: https://atlas.kagura-agent.com
     about: Try Atlas and explore live demos / 体验 Atlas 与交互演示

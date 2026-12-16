@@ -10,7 +10,7 @@
 
 Linear chat works well for agents, but gets hard for humans to follow once threads grow dense. Atlas gives you a local-first infinite canvas where your agent lays out tables, diagrams, screenshots, and comparisons, and you make decisions directly on the pad.
 
-Try Atlas or explore live demos: **[atlas.kagura-agent.com](https://atlas.kagura-agent.com)**
+**Quick Links**: [Try Atlas & Live Demos](https://atlas.kagura-agent.com) · [Template Marketplace](https://atlas.kagura-agent.com/marketplace) · [Show Your Scratchpad (Discussions)](https://github.com/atlas-pad/community/discussions) · [Feedback & Issues](https://github.com/atlas-pad/community/issues)
 
 ### Why Atlas
 
@@ -37,7 +37,7 @@ We are gradually open-sourcing Atlas components, skills, and specs under `atlas-
 
 Agent 看纯文本就够了，但当对话拉长、方案变复杂时，人的大脑很难在线性聊天框里横向对比和拍板。Atlas 提供一张本地优先的活草稿纸：让 Agent 把表格、流程图、截图和方案摊平在画布上，你直接在纸上对比和做决定。
 
-体验产品与交互演示：**[atlas.kagura-agent.com](https://atlas.kagura-agent.com)**
+**快速入口**：[体验 Atlas 与在线演示](https://atlas.kagura-agent.com) · [模板市场 Marketplace](https://atlas.kagura-agent.com/marketplace) · [晒草稿纸与社区讨论](https://github.com/atlas-pad/community/discussions) · [问题反馈与许愿](https://github.com/atlas-pad/community/issues)
 
 ### 为什么用 Atlas
 

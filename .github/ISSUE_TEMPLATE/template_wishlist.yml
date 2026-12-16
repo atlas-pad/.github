@@ -1,0 +1,17 @@
+name: Template Wishlist / 模板许愿
+description: Request a reusable live scratchpad template for a workflow you often run with agents / 许愿一张「印好格子的活草稿纸」模板
+labels: ["template-wishlist"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Workflow or scenario / 你常跟 Agent 聊乱的场景
+      description: What task gets messy in linear chat and would work better on a structured scratchpad? (English or 中文)
+    validations:
+      required: true
+  - type: textarea
+    id: structure
+    attributes:
+      label: Useful tables, diagrams, or checks / 希望包含哪些格子、表格或对比维度
+      placeholder: |
+        - e.g. comparison table, architecture diagram, decision criteria...
