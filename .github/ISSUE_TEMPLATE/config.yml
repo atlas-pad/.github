@@ -1,11 +1,14 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Community Discussions / 社区讨论与安装排错
+  - name: Discord Community / 加入 Discord 实时交流
+    url: https://discord.gg/yRRkJKAUc
+    about: Real-time setup help, agent workflows, and quick feedback / 安装求助、即时交流与反馈
+  - name: GitHub Discussions / GitHub 讨论区
     url: https://github.com/atlas-pad/community/discussions
-    about: Ask MCP install questions, share feedback, or discuss agent workflows / 安装排错、交流工作流或反馈建议
+    about: Searchable Q&A and long-form discussions / 可搜索的排错问答与长讨论
   - name: AtlasPad Homepage / 产品首页
-    url: https://atlas.kagura-agent.com
+    url: https://atlaspad.ai
     about: Try AtlasPad and explore live demos / 体验 AtlasPad 与交互演示
   - name: AtlasPad Marketplace / 模板市场
-    url: https://atlas.kagura-agent.com/marketplace
+    url: https://atlaspad.ai/marketplace
     about: Browse reusable live scratchpad templates / 浏览可复用的 Live 草稿纸模板

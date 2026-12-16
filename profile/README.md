@@ -10,7 +10,7 @@
 
 When linear chat gets too dense, pull up a live scratchpad. Agents lay out the whole picture on a live sandtable — tables, diagrams, screenshots, and comparisons — so humans can see clearly and steer.
 
-**Quick Links**: [Try AtlasPad & Live Demos](https://atlas.kagura-agent.com) · [Template Marketplace](https://atlas.kagura-agent.com/marketplace) · [Community Discussions](https://github.com/atlas-pad/community/discussions) · [Feedback & Issues](https://github.com/atlas-pad/community/issues)
+**Quick Links**: [Try AtlasPad & Live Demos](https://atlaspad.ai) · [Template Marketplace](https://atlaspad.ai/marketplace) · [Discord](https://discord.gg/yRRkJKAUc) · [Community Discussions](https://github.com/atlas-pad/community/discussions) · [Feedback & Issues](https://github.com/atlas-pad/community/issues)
 
 ### Why AtlasPad
 
@@ -24,9 +24,9 @@ When linear chat gets too dense, pull up a live scratchpad. Agents lay out the w
 
 We are gradually open-sourcing AtlasPad components, skills, and specs under `atlas-pad`:
 
-- **[atlas-pad/codex-shell](https://github.com/atlas-pad/codex-shell)** — Declarative, interactive Codex-style demo shell and action playback engine for React ([Live Demo on AtlasPad Homepage](https://atlas.kagura-agent.com))
+- **[atlas-pad/codex-shell](https://github.com/atlas-pad/codex-shell)** — Declarative, interactive Codex-style demo shell and action playback engine for React ([Live Demo on AtlasPad Homepage](https://atlaspad.ai))
 - **[atlas-pad/community](https://github.com/atlas-pad/community)** — Public issues, roadmap, changelog, and feedback (English & 中文)
-- **[AtlasPad Marketplace](https://atlas.kagura-agent.com/marketplace)** — Repeatable live scratchpad templates and real audit examples
+- **[AtlasPad Marketplace](https://atlaspad.ai/marketplace)** — Repeatable live scratchpad templates and real audit examples
 - **`atlas-pad/skills`** *(coming next)* — `$atlas` skill, Codex/MCP setup, and Canvas Composer guides
 
 ---
@@ -37,7 +37,7 @@ We are gradually open-sourcing AtlasPad components, skills, and specs under `atl
 
 聊天框跟不上复杂思考时，随时铺开一张活草稿纸。Agent 把全局摊成活沙盘（表格、流程图、截图与方案对比），让人看清局势、圈画定方向。
 
-**快速入口**：[体验 AtlasPad 与在线演示](https://atlas.kagura-agent.com) · [模板市场 Marketplace](https://atlas.kagura-agent.com/marketplace) · [社区讨论与排错](https://github.com/atlas-pad/community/discussions) · [问题反馈与许愿](https://github.com/atlas-pad/community/issues)
+**快速入口**：[体验 AtlasPad 与在线演示](https://atlaspad.ai) · [模板市场 Marketplace](https://atlaspad.ai/marketplace) · [Discord 社区](https://discord.gg/yRRkJKAUc) · [GitHub 讨论区](https://github.com/atlas-pad/community/discussions) · [问题反馈与许愿](https://github.com/atlas-pad/community/issues)
 
 ### 为什么用 AtlasPad
 
@@ -51,7 +51,7 @@ We are gradually open-sourcing AtlasPad components, skills, and specs under `atl
 
 我们正在 `atlas-pad` 下逐步开源 AtlasPad 的组件、Skill、协议与核心模块：
 
-- **[atlas-pad/codex-shell](https://github.com/atlas-pad/codex-shell)** — 声明式交互 Codex 演示壳与动作回放引擎（React，[AtlasPad 首页即 Live Demo](https://atlas.kagura-agent.com)）
+- **[atlas-pad/codex-shell](https://github.com/atlas-pad/codex-shell)** — 声明式交互 Codex 演示壳与动作回放引擎（React，[AtlasPad 首页即 Live Demo](https://atlaspad.ai)）
 - **[atlas-pad/community](https://github.com/atlas-pad/community)** — 公开 Issue、Roadmap、更新日志与社区反馈（支持中英文）
-- **[AtlasPad Marketplace](https://atlas.kagura-agent.com/marketplace)** — 可直接复用的 Live 草稿纸模板与实测案例
+- **[AtlasPad Marketplace](https://atlaspad.ai/marketplace)** — 可直接复用的 Live 草稿纸模板与实测案例
 - **`atlas-pad/skills`** *(即将发布)* — `$atlas` Skill、Codex / MCP 接入与 Canvas Composer 指南
