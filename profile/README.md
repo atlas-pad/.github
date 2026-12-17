@@ -12,6 +12,29 @@ AI generates faster than humans can process. AtlasPad is a scratchpad next to yo
 
 **Quick Links**: [Try AtlasPad & Live Demos](https://atlaspad.ai) · [Marketplace](https://atlaspad.ai/marketplace) · [Discord](https://discord.gg/yRRkJKAUc) · [Community Discussions](https://github.com/atlas-pad/community/discussions) · [Feedback & Issues](https://github.com/atlas-pad/community/issues)
 
+### Watch the Films
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://atlaspad.ai/#promo-video">
+        <img src="https://raw.githubusercontent.com/atlas-pad/.github/main/profile/assets/promo-same-page.jpg" alt="Watch On the Same Page (1:30)" />
+      </a>
+      <br />
+      <strong><a href="https://atlaspad.ai/#promo-video">On the Same Page (1:30)</a></strong><br />
+      What happens when you stop steering AI through chat alone and share a scratchpad.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://atlaspad.ai/#promo-video">
+        <img src="https://raw.githubusercontent.com/atlas-pad/.github/main/profile/assets/promo-seat-a7.jpg" alt="Watch Seat A7 Debug (0:40)" />
+      </a>
+      <br />
+      <strong><a href="https://atlaspad.ai/#promo-video">Seat A7 Debug (0:40)</a></strong><br />
+      Sketch the ticketing flow with Codex, comment directly on the lock step, and ship the fix.
+    </td>
+  </tr>
+</table>
+
 ### Why AtlasPad
 
 - **Bridge the speed gap**: AI output scales exponentially while human comprehension doesn't. Pull up a scratchpad mid-chat whenever plain text stops being enough.
@@ -39,6 +62,29 @@ We are gradually open-sourcing AtlasPad components, plugins, skills, and specs u
 AI 的生成速度越来越快，但人的理解速度并没有同步增长。AtlasPad 是一张和 AI 共用的草稿纸——聊乱了就铺开来看，摊开方案、对比取舍、批注截图，按自己的节奏把事情想清楚。
 
 **快速入口**：[体验 AtlasPad 与在线演示](https://atlaspad.ai) · [广场 Marketplace](https://atlaspad.ai/marketplace) · [Discord 社区](https://discord.gg/yRRkJKAUc) · [GitHub 讨论区](https://github.com/atlas-pad/community/discussions) · [问题反馈与许愿](https://github.com/atlas-pad/community/issues)
+
+### 看看两支短片
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://atlaspad.ai/#promo-video">
+        <img src="https://raw.githubusercontent.com/atlas-pad/.github/main/profile/assets/promo-same-page.jpg" alt="播放《终于在同一页上了》(1:30)" />
+      </a>
+      <br />
+      <strong><a href="https://atlaspad.ai/#promo-video">终于在同一页上了（1:30）</a></strong><br />
+      只靠聊天框带 AI 找路 vs. 摊开同一张草稿纸。
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://atlaspad.ai/#promo-video">
+        <img src="https://raw.githubusercontent.com/atlas-pad/.github/main/profile/assets/promo-seat-a7.jpg" alt="播放《A7 重复售票》(0:40)" />
+      </a>
+      <br />
+      <strong><a href="https://atlaspad.ai/#promo-video">A7 重复售票（0:40）</a></strong><br />
+      让 Codex 在白板画出购票流程，直接评论定下 10 分钟锁座，回到代码一次修好。
+    </td>
+  </tr>
+</table>
 
 ### 为什么用 AtlasPad
 
