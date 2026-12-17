@@ -1,5 +1,5 @@
 name: Template Wishlist / 模板许愿
-description: Request a reusable live scratchpad template for a workflow you often run with agents / 许愿一张「印好格子的活草稿纸」模板
+description: Request a reference scratchpad template for a workflow you often run with AI / 许愿一张你常用的参考草稿纸模板
 labels: ["template-wishlist"]
 body:
   - type: textarea
