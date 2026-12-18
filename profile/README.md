@@ -36,7 +36,7 @@ We are gradually open-sourcing AtlasPad plugins, demo shells, skills, and specs 
 
 ## 简体中文
 
-**AtlasPad · 放在 AI 旁边的 Live 草稿纸。**
+**AI 可能用不着草稿纸，但是我需要。** 和 AI 共用的草稿纸。
 
 聊天框跟不上复杂思考时，随时铺开一张活草稿纸。Agent 把全局摊成活沙盘（表格、流程图、截图与方案对比），让人看清局势、圈画定方向。
 
