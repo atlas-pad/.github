@@ -6,7 +6,7 @@
 
 ## English
 
-**A scratchpad next to your AI.**
+**AI might not need a scratchpad, but I do.** A shared scratchpad for you and your AI.
 
 When linear chat gets too dense, pull up a live scratchpad. Agents lay out the whole picture on a live sandtable — tables, diagrams, screenshots, and comparisons — so humans can see clearly and steer.
 
