@@ -24,6 +24,7 @@ When AI output outpaces human comprehension and linear chat gets too dense, open
 
 We are gradually open-sourcing AtlasPad plugins, demo shells, skills, and specs under `atlas-pad`:
 
+- **[atlas-pad/mermaid-flowchart-ops](https://github.com/atlas-pad/mermaid-flowchart-ops)** — Bidirectional Mermaid flowchart engine in TypeScript: ELK layout, atomic node/edge edits, and lossless source rewrite (`npm: @atlas-pad/mermaid-flowchart-ops`)
 - **[atlas-pad/dsh-plugin](https://github.com/atlas-pad/dsh-plugin)** — AtlasPad plugin for DeepSeek Harness (`dsh`): live shared visual workspace via MCP App in the right sidebar (`npm: @atlas-pad/dsh-plugin`)
 - **[atlas-pad/skills](https://github.com/atlas-pad/skills)** — Official Agent Skills for AtlasPad: shared visual workspace workflow, Bright Paper canvas design guide, and Flow execution
 - **[atlas-pad/codex-shell](https://github.com/atlas-pad/codex-shell)** — Declarative, interactive Codex-style demo shell and action playback engine for React ([Live Demo on AtlasPad](https://atlaspad.ai))
@@ -54,6 +55,7 @@ We are gradually open-sourcing AtlasPad plugins, demo shells, skills, and specs 
 
 我们正在 `atlas-pad` 下逐步开源 AtlasPad 的插件、交互演示壳、Skill、协议与核心模块：
 
+- **[atlas-pad/mermaid-flowchart-ops](https://github.com/atlas-pad/mermaid-flowchart-ops)** — 纯 TypeScript 双向 Mermaid 流程图引擎：ELK 布局、节点/边原子增删改与无损回写源码（已发布 npm：`@atlas-pad/mermaid-flowchart-ops`）
 - **[atlas-pad/dsh-plugin](https://github.com/atlas-pad/dsh-plugin)** — DeepSeek Harness（`dsh`）右侧栏实时可视化工作区插件（已发布 npm：`@atlas-pad/dsh-plugin`）
 - **[atlas-pad/skills](https://github.com/atlas-pad/skills)** — AtlasPad 官方 Agent Skills：画板协作流程、Bright Paper 设计指南与 Flow 执行说明
 - **[atlas-pad/codex-shell](https://github.com/atlas-pad/codex-shell)** — 声明式交互 Codex 演示壳与动作回放引擎（React，[AtlasPad 首页即 Live Demo](https://atlaspad.ai)）
